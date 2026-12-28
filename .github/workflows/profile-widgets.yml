@@ -1,0 +1,65 @@
+name: Update Profile Widgets
+
+on:
+  schedule:
+    - cron: '23 */6 * * *' # Every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-widgets
+  cancel-in-progress: true
+
+jobs:
+  widgets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update Retro TV (CathodeRayStats)
+        uses: Cheese-Cheese/CathodeRayStats@v1
+        with:
+          username: ${{ github.repository_owner }}
+          tv-color: walnut
+          screen-color: green
+          tv-style: classic
+          show-antennas: true
+          featured-repo: kernel-r
+          channel: all
+          channel-duration: '4'
+          knob-type: line
+          timezone-offset-minutes: '330'
+          output-path: dist/retro-tv.svg
+          commit-and-push: false
+
+      - name: Update Solar System (Custom CRT SVG)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_PATH: profile/solar-system.svg
+        run: python3 scripts/generate_solar_system.py
+
+      - name: Validate SVGs
+        run: |
+          set -euo pipefail
+          for svg in dist/retro-tv.svg profile/solar-system.svg; do
+            test -s "${svg}"
+            grep -q "<svg" "${svg}"
+            grep -q "</svg>" "${svg}"
+          done
+
+      - name: Commit and Push Updated Widgets
+        run: |
+          set -euo pipefail
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/retro-tv.svg profile/solar-system.svg
+          if git diff --staged --quiet; then
+            echo "No widget changes to commit."
+          else
+            git commit -m "chore: update profile widgets [skip ci]"
+            git push
+          fi
