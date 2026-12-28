@@ -1,45 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Retro CRT Solar System for @Dhruv1249">
   <defs>
-    <!-- Walnut wooden outer frame matching CathodeRayStats -->
     <linearGradient id="walnut-frame" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#6b4428" />
       <stop offset="18%" stop-color="#5a3820" />
       <stop offset="85%" stop-color="#482c18" />
       <stop offset="100%" stop-color="#382212" />
     </linearGradient>
-
-    <!-- Recessed deep-space emerald CRT screen -->
     <radialGradient id="crt-bg" cx="50%" cy="51%" r="62%">
       <stop offset="0%" stop-color="#102418" />
       <stop offset="45%" stop-color="#09150f" />
       <stop offset="100%" stop-color="#040907" />
     </radialGradient>
-
-    <!-- Warm amber sun halo -->
     <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34" />
       <stop offset="40%" stop-color="#d97706" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
     </radialGradient>
-
     <radialGradient id="sun-ring" cx="35%" cy="30%" r="70%">
       <stop offset="0%" stop-color="#fef3c7" />
       <stop offset="55%" stop-color="#f59e0b" />
       <stop offset="100%" stop-color="#b45309" />
     </radialGradient>
-
-    <!-- Subtle CRT scanlines -->
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="#000000" opacity="0.22" />
     </pattern>
-
-    <!-- Subtle glass reflection -->
     <linearGradient id="glass-sheen" x1="0" y1="0" x2="0.45" y2="0.65">
       <stop offset="0%" stop-color="#d1fae5" stop-opacity="0.065" />
       <stop offset="35%" stop-color="#d1fae5" stop-opacity="0.015" />
       <stop offset="100%" stop-color="#000000" stop-opacity="0" />
     </linearGradient>
-
     <clipPath id="screen-clip">
       <rect x="18" y="18" width="964" height="524" rx="22" ry="22" />
     </clipPath>
@@ -91,34 +80,19 @@
     </style>
   </defs>
 
-  <!-- Outer Walnut Frame -->
   <rect x="0" y="0" width="1000" height="560" rx="28" ry="28" fill="url(#walnut-frame)" />
   <rect x="2" y="2" width="996" height="556" rx="26" ry="26" fill="none" stroke="#8a5a36" stroke-opacity="0.45" stroke-width="1.5" />
-
-  <!-- Dark Inner Bezel -->
   <rect x="12" y="12" width="976" height="536" rx="25" ry="25" fill="#120c08" />
 
-  <!-- CRT Screen Contents -->
   <g clip-path="url(#screen-clip)">
     <rect x="18" y="18" width="964" height="524" fill="url(#crt-bg)" />
-
-    <!-- Starfield -->
     <circle cx="789" cy="455" r="0.84" fill="#a7f3d0" opacity="0.34" class="tw1" /><circle cx="787" cy="509" r="2.0" fill="#fef3c7" opacity="0.33" /><circle cx="784" cy="203" r="1.68" fill="#d1fae5" opacity="0.21" /><circle cx="246" cy="302" r="1.17" fill="#6ee7b7" opacity="0.6" /><circle cx="271" cy="410" r="1.78" fill="#6ee7b7" opacity="0.25" class="tw2" /><circle cx="929" cy="160" r="2.04" fill="#a7f3d0" opacity="0.43" /><circle cx="840" cy="458" r="1.91" fill="#86efac" opacity="0.66" /><circle cx="336" cy="126" r="0.94" fill="#86efac" opacity="0.28" /><circle cx="239" cy="218" r="1.5" fill="#86efac" opacity="0.41" class="tw3" /><circle cx="430" cy="254" r="1.29" fill="#d1fae5" opacity="0.24" /><circle cx="884" cy="419" r="1.21" fill="#a7f3d0" opacity="0.49" /><circle cx="371" cy="277" r="1.93" fill="#d1fae5" opacity="0.51" /><circle cx="851" cy="420" r="1.75" fill="#fef3c7" opacity="0.53" class="tw1" /><circle cx="440" cy="126" r="0.88" fill="#a7f3d0" opacity="0.18" /><circle cx="409" cy="363" r="1.15" fill="#fef3c7" opacity="0.32" /><circle cx="572" cy="416" r="1.69" fill="#fef3c7" opacity="0.66" /><circle cx="447" cy="251" r="1.34" fill="#fef3c7" opacity="0.64" class="tw2" /><circle cx="611" cy="495" r="1.76" fill="#86efac" opacity="0.31" /><circle cx="544" cy="291" r="1.24" fill="#fef3c7" opacity="0.21" /><circle cx="928" cy="503" r="1.08" fill="#6ee7b7" opacity="0.62" /><circle cx="369" cy="60" r="1.25" fill="#d1fae5" opacity="0.3" class="tw3" /><circle cx="656" cy="331" r="1.51" fill="#a7f3d0" opacity="0.18" /><circle cx="301" cy="72" r="0.81" fill="#fef3c7" opacity="0.33" /><circle cx="949" cy="302" r="1.71" fill="#d1fae5" opacity="0.34" /><circle cx="411" cy="436" r="1.33" fill="#86efac" opacity="0.3" class="tw1" /><circle cx="142" cy="196" r="1.45" fill="#6ee7b7" opacity="0.25" /><circle cx="781" cy="335" r="1.93" fill="#86efac" opacity="0.25" /><circle cx="597" cy="366" r="1.91" fill="#86efac" opacity="0.54" /><circle cx="672" cy="356" r="1.25" fill="#d1fae5" opacity="0.63" class="tw2" /><circle cx="471" cy="381" r="1.73" fill="#6ee7b7" opacity="0.67" /><circle cx="830" cy="107" r="1.94" fill="#d1fae5" opacity="0.4" /><circle cx="665" cy="357" r="0.86" fill="#6ee7b7" opacity="0.4" /><circle cx="396" cy="219" r="1.95" fill="#a7f3d0" opacity="0.33" class="tw3" /><circle cx="696" cy="492" r="0.78" fill="#6ee7b7" opacity="0.6" /><circle cx="144" cy="298" r="1.0" fill="#86efac" opacity="0.56" /><circle cx="383" cy="247" r="1.51" fill="#d1fae5" opacity="0.62" /><circle cx="406" cy="187" r="0.77" fill="#a7f3d0" opacity="0.52" class="tw1" /><circle cx="271" cy="221" r="1.87" fill="#fef3c7" opacity="0.28" /><circle cx="629" cy="439" r="1.82" fill="#d1fae5" opacity="0.57" /><circle cx="601" cy="246" r="0.91" fill="#86efac" opacity="0.32" /><circle cx="641" cy="172" r="1.74" fill="#d1fae5" opacity="0.39" class="tw2" /><circle cx="380" cy="351" r="1.1" fill="#6ee7b7" opacity="0.29" /><circle cx="956" cy="173" r="2.03" fill="#d1fae5" opacity="0.43" /><circle cx="246" cy="259" r="2.02" fill="#d1fae5" opacity="0.66" /><circle cx="310" cy="443" r="1.91" fill="#6ee7b7" opacity="0.58" class="tw3" /><circle cx="484" cy="397" r="1.82" fill="#6ee7b7" opacity="0.29" /><circle cx="769" cy="43" r="1.05" fill="#86efac" opacity="0.51" /><circle cx="816" cy="408" r="1.99" fill="#d1fae5" opacity="0.4" /><circle cx="416" cy="173" r="1.91" fill="#fef3c7" opacity="0.39" class="tw1" /><circle cx="926" cy="493" r="1.58" fill="#86efac" opacity="0.36" /><circle cx="317" cy="208" r="0.84" fill="#86efac" opacity="0.19" /><circle cx="203" cy="110" r="0.75" fill="#fef3c7" opacity="0.51" /><circle cx="605" cy="502" r="1.49" fill="#d1fae5" opacity="0.63" class="tw2" /><circle cx="936" cy="122" r="0.76" fill="#6ee7b7" opacity="0.19" /><circle cx="61" cy="216" r="1.48" fill="#a7f3d0" opacity="0.47" /><circle cx="672" cy="97" r="1.73" fill="#fef3c7" opacity="0.52" /><circle cx="156" cy="380" r="1.73" fill="#6ee7b7" opacity="0.7" class="tw3" /><circle cx="118" cy="354" r="1.65" fill="#fef3c7" opacity="0.24" /><circle cx="693" cy="371" r="1.79" fill="#a7f3d0" opacity="0.24" /><circle cx="394" cy="97" r="1.03" fill="#fef3c7" opacity="0.27" /><circle cx="563" cy="365" r="1.31" fill="#86efac" opacity="0.48" class="tw1" /><circle cx="85" cy="277" r="0.75" fill="#6ee7b7" opacity="0.7" /><circle cx="777" cy="198" r="1.7" fill="#86efac" opacity="0.45" /><circle cx="675" cy="380" r="1.13" fill="#86efac" opacity="0.2" /><circle cx="294" cy="234" r="1.36" fill="#6ee7b7" opacity="0.2" class="tw2" /><circle cx="592" cy="469" r="1.77" fill="#6ee7b7" opacity="0.26" /><circle cx="698" cy="243" r="1.05" fill="#a7f3d0" opacity="0.42" /><circle cx="119" cy="375" r="2.02" fill="#86efac" opacity="0.21" /><circle cx="249" cy="349" r="0.84" fill="#fef3c7" opacity="0.62" class="tw3" /><circle cx="562" cy="408" r="1.94" fill="#d1fae5" opacity="0.3" /><circle cx="59" cy="367" r="1.6" fill="#86efac" opacity="0.45" /><circle cx="539" cy="157" r="1.93" fill="#d1fae5" opacity="0.53" /><circle cx="420" cy="269" r="1.1" fill="#d1fae5" opacity="0.28" class="tw1" /><circle cx="199" cy="264" r="1.29" fill="#d1fae5" opacity="0.56" /><circle cx="868" cy="266" r="1.13" fill="#6ee7b7" opacity="0.53" /><circle cx="426" cy="408" r="0.8" fill="#a7f3d0" opacity="0.33" /><circle cx="775" cy="244" r="1.57" fill="#6ee7b7" opacity="0.2" class="tw2" /><circle cx="843" cy="178" r="1.67" fill="#fef3c7" opacity="0.3" /><circle cx="909" cy="134" r="1.78" fill="#86efac" opacity="0.6" /><circle cx="803" cy="461" r="1.01" fill="#6ee7b7" opacity="0.25" /><circle cx="625" cy="50" r="1.1" fill="#86efac" opacity="0.49" class="tw3" /><circle cx="575" cy="316" r="1.67" fill="#6ee7b7" opacity="0.71" /><circle cx="628" cy="89" r="0.77" fill="#86efac" opacity="0.72" /><circle cx="173" cy="494" r="1.4" fill="#fef3c7" opacity="0.66" /><circle cx="317" cy="316" r="0.73" fill="#86efac" opacity="0.32" class="tw1" /><circle cx="565" cy="51" r="1.84" fill="#d1fae5" opacity="0.72" /><circle cx="617" cy="56" r="2.09" fill="#6ee7b7" opacity="0.21" /><circle cx="662" cy="361" r="1.34" fill="#d1fae5" opacity="0.26" /><circle cx="439" cy="332" r="1.63" fill="#86efac" opacity="0.2" class="tw2" /><circle cx="938" cy="508" r="1.18" fill="#d1fae5" opacity="0.65" /><circle cx="174" cy="174" r="0.78" fill="#6ee7b7" opacity="0.7" /><circle cx="214" cy="148" r="1.19" fill="#d1fae5" opacity="0.63" /><circle cx="552" cy="343" r="0.86" fill="#6ee7b7" opacity="0.72" class="tw3" /><circle cx="215" cy="252" r="2.08" fill="#fef3c7" opacity="0.24" /><circle cx="609" cy="87" r="0.71" fill="#fef3c7" opacity="0.48" /><circle cx="272" cy="197" r="1.83" fill="#6ee7b7" opacity="0.72" />
-
-    <!-- Faint CRT radar crosshairs -->
-    
     <line x1="38" y1="286" x2="452" y2="286" stroke="#4ade80" stroke-opacity="0.10" stroke-width="1" />
     <line x1="548" y1="286" x2="962" y2="286" stroke="#4ade80" stroke-opacity="0.10" stroke-width="1" />
     <line x1="500" y1="41" x2="500" y2="238" stroke="#4ade80" stroke-opacity="0.10" stroke-width="1" />
     <line x1="500" y1="334" x2="500" y2="531" stroke="#4ade80" stroke-opacity="0.10" stroke-width="1" />
-
-    <!-- Sun ambient corona -->
     <circle cx="500" cy="286" r="145" fill="url(#sun-glow)" />
-
-    <!-- Orbital ellipses -->
     <ellipse cx="500" cy="286" rx="132" ry="82" fill="none" stroke="#4ade80" stroke-opacity="0.260" stroke-width="1.1" /><ellipse cx="500" cy="286" rx="196" ry="118" fill="none" stroke="#4ade80" stroke-opacity="0.238" stroke-width="1.1" stroke-dasharray="3 6" /><ellipse cx="500" cy="286" rx="256" ry="150" fill="none" stroke="#4ade80" stroke-opacity="0.216" stroke-width="1.1" /><ellipse cx="500" cy="286" rx="316" ry="180" fill="none" stroke="#4ade80" stroke-opacity="0.194" stroke-width="1.1" stroke-dasharray="3 6" /><ellipse cx="500" cy="286" rx="374" ry="208" fill="none" stroke="#4ade80" stroke-opacity="0.172" stroke-width="1.1" /><ellipse cx="500" cy="286" rx="428" ry="234" fill="none" stroke="#4ade80" stroke-opacity="0.150" stroke-width="1.1" stroke-dasharray="3 6" />
-
-    <!-- Central Sun (@Dhruv1249) -->
     
       <clipPath id="sun-avatar-clip">
         <circle cx="500" cy="286" r="33" />
@@ -127,23 +101,19 @@
       <circle cx="500" cy="286" r="36" fill="url(#sun-ring)" />
       <image href="data:image/jpeg;base64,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" x="467" y="253" width="66" height="66" clip-path="url(#sun-avatar-clip)" preserveAspectRatio="xMidYMid slice" />
       <circle cx="500" cy="286" r="33.5" fill="none" stroke="#fde68a" stroke-width="1.8" stroke-opacity="0.9" />
-      <text x="500" y="337" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#fde68a" letter-spacing="1.4">@DHRUV1249</text>
-
-    <!-- Language planets + curated flagship moons -->
+      <text x="500" y="337" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" fill="#fde68a" letter-spacing="1.4">@DHRUV1249</text>
     
       <g class="planet-bob-1">
         
         <circle cx="388.1" cy="242.5" r="21" fill="#5eead4" opacity="0.14" />
         <circle cx="388.1" cy="242.5" r="17" fill="url(#pl-0)" stroke="#ccfbf1" stroke-opacity="0.45" stroke-width="0.9" />
         
-        <text x="388.1" y="246.3" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">TS</text>
+        <text x="388.1" y="246.3" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">TS</text>
         
         <circle cx="388.1" cy="242.5" r="23.6" fill="none" stroke="#5eead4" stroke-opacity="0.24" stroke-width="0.8" stroke-dasharray="2 3" />
-        <g class="moon-pulse">
-          <circle cx="374.1" cy="223.5" r="3.4" fill="#e2fbe8" stroke="#5eead4" stroke-width="0.8" />
-        </g>
-        <text x="364.1" y="218.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">open-overleaf</text>
-        <text x="388.1" y="275.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#ccfbf1" letter-spacing="0.5">TypeScript <tspan fill="#5eead4" font-weight="400">29.6%</tspan></text>
+        <circle cx="374.1" cy="223.5" r="3.4" fill="#e2fbe8" stroke="#5eead4" stroke-width="0.8" />
+        <text x="364.1" y="218.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">open-overleaf</text>
+        <text x="388.1" y="275.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#ccfbf1" letter-spacing="0.5">TypeScript <tspan fill="#5eead4" font-weight="400">29.6%</tspan></text>
       </g>
       <circle r="2.1" fill="#ccfbf1" opacity="0.75"><animateMotion dur="46s" repeatCount="indefinite" begin="-27.1s" path="M 632 286 A 132 82 0 1 0 368 286 A 132 82 0 1 0 632 286" /></circle>
       <g class="planet-bob-2">
@@ -151,14 +121,12 @@
         <circle cx="662.5" cy="220.0" r="20" fill="#f2c14e" opacity="0.14" />
         <circle cx="662.5" cy="220.0" r="16" fill="url(#pl-1)" stroke="#fef3c7" stroke-opacity="0.45" stroke-width="0.9" />
         
-        <text x="662.5" y="223.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">JS</text>
+        <text x="662.5" y="223.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">JS</text>
         
         <circle cx="662.5" cy="220.0" r="26.0" fill="none" stroke="#f2c14e" stroke-opacity="0.24" stroke-width="0.8" stroke-dasharray="2 3" />
-        <g class="moon-pulse">
-          <circle cx="686.5" cy="210.0" r="3.4" fill="#e2fbe8" stroke="#f2c14e" stroke-width="0.8" />
-        </g>
-        <text x="693.5" y="213.0" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">Pr-Tracker</text>
-        <text x="662.5" y="252.0" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#fef3c7" letter-spacing="0.5">JavaScript <tspan fill="#6ee7b7" font-weight="400">25.7%</tspan></text>
+        <circle cx="686.5" cy="210.0" r="3.4" fill="#e2fbe8" stroke="#f2c14e" stroke-width="0.8" />
+        <text x="693.5" y="213.0" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">Pr-Tracker</text>
+        <text x="662.5" y="252.0" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#fef3c7" letter-spacing="0.5">JavaScript <tspan fill="#6ee7b7" font-weight="400">25.6%</tspan></text>
       </g>
       <circle r="2.1" fill="#fef3c7" opacity="0.75"><animateMotion dur="62s" repeatCount="indefinite" begin="-56.1s" path="M 696 286 A 196 118 0 1 0 304 286 A 196 118 0 1 0 696 286" /></circle>
       <g class="planet-bob-3">
@@ -166,9 +134,9 @@
         <circle cx="677.8" cy="393.9" r="17" fill="#4fd1c5" opacity="0.14" />
         <circle cx="677.8" cy="393.9" r="13" fill="url(#pl-2)" stroke="#e6fffa" stroke-opacity="0.45" stroke-width="0.9" />
         
-        <text x="677.8" y="397.7" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">DT</text>
+        <text x="677.8" y="397.7" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">DT</text>
         
-        <text x="677.8" y="422.9" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#e6fffa" letter-spacing="0.5">Dart <tspan fill="#6ee7b7" font-weight="400">9.5%</tspan></text>
+        <text x="677.8" y="422.9" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#e6fffa" letter-spacing="0.5">Dart <tspan fill="#6ee7b7" font-weight="400">9.5%</tspan></text>
       </g>
       <circle r="2.1" fill="#e6fffa" opacity="0.75"><animateMotion dur="76s" repeatCount="indefinite" begin="-9.7s" path="M 756 286 A 256 150 0 1 0 244 286 A 256 150 0 1 0 756 286" /></circle>
       <g class="planet-bob-1">
@@ -176,14 +144,12 @@
         <circle cx="238.0" cy="386.7" r="18" fill="#6ee7b7" opacity="0.14" />
         <circle cx="238.0" cy="386.7" r="14" fill="url(#pl-3)" stroke="#d1fae5" stroke-opacity="0.45" stroke-width="0.9" />
         
-        <text x="238.0" y="390.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">GO</text>
+        <text x="238.0" y="390.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">GO</text>
         
         <circle cx="238.0" cy="386.7" r="26.8" fill="none" stroke="#6ee7b7" stroke-opacity="0.24" stroke-width="0.8" stroke-dasharray="2 3" />
-        <g class="moon-pulse">
-          <circle cx="214.0" cy="398.7" r="3.4" fill="#e2fbe8" stroke="#6ee7b7" stroke-width="0.8" />
-        </g>
-        <text x="207.0" y="401.7" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">Job-cruiser</text>
-        <text x="238.0" y="416.7" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#d1fae5" letter-spacing="0.5">Go <tspan fill="#6ee7b7" font-weight="400">7.8%</tspan></text>
+        <circle cx="214.0" cy="398.7" r="3.4" fill="#e2fbe8" stroke="#6ee7b7" stroke-width="0.8" />
+        <text x="207.0" y="401.7" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">Job-cruiser</text>
+        <text x="238.0" y="416.7" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#d1fae5" letter-spacing="0.5">Go <tspan fill="#6ee7b7" font-weight="400">7.8%</tspan></text>
       </g>
       <circle r="2.1" fill="#d1fae5" opacity="0.75"><animateMotion dur="92s" repeatCount="indefinite" begin="-37.3s" path="M 816 286 A 316 180 0 1 0 184 286 A 316 180 0 1 0 816 286" /></circle>
       <g class="planet-bob-2">
@@ -191,14 +157,12 @@
         <circle cx="372.1" cy="90.5" r="17" fill="#a3e635" opacity="0.14" />
         <circle cx="372.1" cy="90.5" r="13" fill="url(#pl-4)" stroke="#ecfccb" stroke-opacity="0.45" stroke-width="0.9" />
         
-        <text x="372.1" y="94.3" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">PY</text>
+        <text x="372.1" y="94.3" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="9" font-weight="800" fill="#062016" opacity="0.9">PY</text>
         
         <circle cx="372.1" cy="90.5" r="25.1" fill="none" stroke="#a3e635" stroke-opacity="0.24" stroke-width="0.8" stroke-dasharray="2 3" />
-        <g class="moon-pulse">
-          <circle cx="394.1" cy="78.5" r="3.4" fill="#e2fbe8" stroke="#a3e635" stroke-width="0.8" />
-        </g>
-        <text x="401.1" y="81.5" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">CALYX</text>
-        <text x="372.1" y="119.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#ecfccb" letter-spacing="0.5">Python <tspan fill="#6ee7b7" font-weight="400">7.1%</tspan></text>
+        <circle cx="394.1" cy="78.5" r="3.4" fill="#e2fbe8" stroke="#a3e635" stroke-width="0.8" />
+        <text x="401.1" y="81.5" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">CALYX</text>
+        <text x="372.1" y="119.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#ecfccb" letter-spacing="0.5">Python <tspan fill="#6ee7b7" font-weight="400">7.2%</tspan></text>
       </g>
       <circle r="2.1" fill="#ecfccb" opacity="0.75"><animateMotion dur="108s" repeatCount="indefinite" begin="-75.0s" path="M 874 286 A 374 208 0 1 0 126 286 A 374 208 0 1 0 874 286" /></circle>
       <g class="planet-bob-3">
@@ -206,35 +170,25 @@
         <circle cx="921.5" cy="326.6" r="19" fill="#d98f54" opacity="0.14" />
         <circle cx="921.5" cy="326.6" r="15" fill="url(#pl-5)" stroke="#fde68a" stroke-opacity="0.45" stroke-width="0.9" />
         <path d="M 950.0 326.6 A 28.5 8.7 -18 0 1 893.0 326.6" fill="none" stroke="#fde68a" stroke-opacity="0.88" stroke-width="2.8" />
-        <text x="921.5" y="330.4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">RS</text>
+        <text x="921.5" y="330.4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="800" fill="#062016" opacity="0.9">RS</text>
         
         <circle cx="921.5" cy="326.6" r="30.3" fill="none" stroke="#d98f54" stroke-opacity="0.24" stroke-width="0.8" stroke-dasharray="2 3" />
-        <g class="moon-pulse">
-          <circle cx="917.5" cy="296.6" r="3.4" fill="#e2fbe8" stroke="#d98f54" stroke-width="0.8" />
-        </g>
-        <text x="917.5" y="289.6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">kernel-r</text>
-        <text x="921.5" y="362.6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#fde68a" letter-spacing="0.5">Rust <tspan fill="#fcd34d" font-weight="400">3.9%</tspan></text>
+        <circle cx="917.5" cy="296.6" r="3.4" fill="#e2fbe8" stroke="#d98f54" stroke-width="0.8" />
+        <text x="917.5" y="289.6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" fill="#a7f3d0" opacity="0.95">kernel-r</text>
+        <text x="921.5" y="362.6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#fde68a" letter-spacing="0.5">Rust <tspan fill="#fcd34d" font-weight="400">3.9%</tspan></text>
       </g>
       <circle r="2.1" fill="#fde68a" opacity="0.75"><animateMotion dur="128s" repeatCount="indefinite" begin="-3.6s" path="M 928 286 A 428 234 0 1 0 72 286 A 428 234 0 1 0 928 286" /></circle>
-
-    <!-- Corner HUD Brackets -->
     <g stroke="#4ade80" stroke-opacity="0.42" stroke-width="1.5" fill="none">
       <path d="M 32 54 L 32 34 L 54 34" />
       <path d="M 968 54 L 968 34 L 946 34" />
       <path d="M 32 506 L 32 526 L 54 526" />
       <path d="M 968 506 L 968 526 L 946 526" />
     </g>
-
-    <!-- Top Telemetry Bar -->
     <circle cx="44" cy="49" r="3.6" fill="#4ade80" class="live-dot" />
-    <text x="54" y="53" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#86efac" letter-spacing="1.4">CH 09 · SOLAR SYSTEM</text>
-    <text x="954" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6ee7b7" letter-spacing="1">1,195 CONTRIB/YR · 46 REPOS</text>
-
-    <!-- Bottom Legend / Telemetry -->
-    <text x="44" y="519" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#6ee7b7" opacity="0.82" letter-spacing="0.8">SUN = @DHRUV1249   ·   PLANETS = LANGUAGES   ·   MOONS = FLAGSHIP REPOS</text>
-    <text x="954" y="519" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#4ade80" opacity="0.68" letter-spacing="0.6">28 Dec 2026 · 15:53 IST</text>
-
-    <!-- Scanlines & glass sheen -->
+    <text x="54" y="53" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700" fill="#86efac" letter-spacing="1.4">SOLAR SYSTEM · @DHRUV1249</text>
+    <text x="954" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" fill="#6ee7b7" letter-spacing="1">1,198 CONTRIB/YR · 46 REPOS</text>
+    <text x="44" y="519" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#6ee7b7" opacity="0.82" letter-spacing="0.8">SUN = @DHRUV1249   ·   PLANETS = LANGUAGES   ·   MOONS = PROJECTS</text>
+    <text x="954" y="519" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.2" fill="#4ade80" opacity="0.68" letter-spacing="0.6">28 Dec 2026 · 16:17 IST</text>
     <rect x="18" y="18" width="964" height="524" fill="url(#scanlines)" pointer-events="none" />
     <rect x="18" y="18" width="964" height="524" fill="url(#glass-sheen)" pointer-events="none" />
   </g>
