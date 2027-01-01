@@ -188,7 +188,7 @@
     <text x="54" y="53" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700" fill="#86efac" letter-spacing="1.4">SOLAR SYSTEM · @DHRUV1249</text>
     <text x="954" y="53" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" fill="#6ee7b7" letter-spacing="1">1,204 CONTRIB/YR · 46 REPOS</text>
     <text x="44" y="519" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#6ee7b7" opacity="0.82" letter-spacing="0.8">SUN = @DHRUV1249   ·   PLANETS = LANGUAGES   ·   MOONS = PROJECTS</text>
-    <text x="954" y="519" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.2" fill="#4ade80" opacity="0.68" letter-spacing="0.6">01 Jan 2027 · 01:30 IST</text>
+    <text x="954" y="519" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.2" fill="#4ade80" opacity="0.68" letter-spacing="0.6">01 Jan 2027 · 12:49 IST</text>
     <rect x="18" y="18" width="964" height="524" fill="url(#scanlines)" pointer-events="none" />
     <rect x="18" y="18" width="964" height="524" fill="url(#glass-sheen)" pointer-events="none" />
   </g>
